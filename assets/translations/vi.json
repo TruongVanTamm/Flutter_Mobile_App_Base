@@ -1,0 +1,30 @@
+{
+  "app": {
+    "title": "EasyChinese",
+    "subtitle": "Học tiếng Trung hiệu quả"
+  },
+  "navigation": {
+    "lessons": "Bài học chính",
+    "practice": "Luyện tập",
+    "profile": "Hồ sơ"
+  },
+  "exercises": {
+    "multipleChoice": {
+      "instruction": "Chọn đáp án đúng",
+      "complete": "Tuyệt vời! Bạn đã trả lời đúng!",
+      "retry": "Thử lại"
+    },
+    "characterWriting": {
+      "instruction": "Viết ký tự theo đúng thứ tự nét",
+      "strokeOrder": "Theo đúng thứ tự nét",
+      "wellDone": "Viết tuyệt vời!"
+    }
+  },
+  "common": {
+    "loading": "Đang tải...",
+    "error": "Có lỗi xảy ra",
+    "retry": "Thử lại",
+    "continue": "Tiếp tục",
+    "back": "Quay lại"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "app": {
+    "title": "EasyChinese",
+    "subtitle": "Learn Chinese Effectively"
+  },
+  "navigation": {
+    "lessons": "Main Lessons",
+    "practice": "Practice",
+    "profile": "Profile"
+  },
+  "exercises": {
+    "multipleChoice": {
+      "instruction": "Select the correct answer",
+      "complete": "Great! You got it right!",
+      "retry": "Try again"
+    },
+    "characterWriting": {
+      "instruction": "Write the character following the stroke order",
+      "strokeOrder": "Follow the stroke order",
+      "wellDone": "Excellent writing!"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try Again",
+    "continue": "Continue",
+    "back": "Back"
+  }
+}
